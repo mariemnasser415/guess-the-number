@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="card">
+    <h2> Guess The Number🎮</h2>
+
+    <label>Choose The Level</label>
+    <select id="difficulty">
+      <option value="easy">easy(1-50 / 12 Attempts)</option>
+      <option value="medium" selected>medium (1-100 / 10 Attempts)</option>
+      <option value="hard">hard (1-200 / 8 Attempts)</option>
+    </select>
+
+    <p id="rangeText"></p>
+    <input id="guessInput" type="number" placeholder="Write Your Number" />
+    <div style="display:flex;gap:8px;justify-content:center;">
+      <button id="submitBtn">Guess</button>
+      <button id="resetBtn">Restart</button>
+    </div>
+    <p class="hint" id="message"></p>
+    <p id="attempts"></p>
+    <p class="score">🏆The Best Score: <span id="highScore">—</span></p>
+  </div>
+
+  <audio id="winSound" src="https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg"></audio>
+  <audio id="loseSound" src="https://actions.google.com/sounds/v1/cartoon/wood_plank_flicks.ogg"></audio>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
